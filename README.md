@@ -134,7 +134,7 @@ These projects are selected to show different engineering strengths. Open each r
 
 **Interested in AI/ML engineering, applied research and software development opportunities.**
 
-<a href="mailto:neelamguptaneelamgupta8@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-6D28D9?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact me" /></a>
+<a href="mailto:kunalgupta28k@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-6D28D9?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact me" /></a>
 
 <sub>Thanks for visiting. Have a great day! ✨</sub>
 
