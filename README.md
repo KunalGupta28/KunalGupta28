@@ -1,12 +1,20 @@
-\<div align="center">   \<img     src="assets/kunal_github_header_animated.gif"     width="100%"     alt="Kunal Gupta — AI/ML Engineer"   /> \</div>
+<div align="center">
+  <img src="assets/kunal_github_header_animated.gif" width="100%" alt="Kunal Gupta — AI/ML Engineer" />
+</div>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F4B14A&center=true&vCenter=true&width=760&lines=Building+useful+AI+%2F+ML+systems.;Turning+ideas+into+working+software.;Exploring+computer+vision%2C+RAG+and+intelligent+applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=2800\&pause=900\&color=F4B14A\&center=true\&vCenter=true\&width=760\&lines=Building+useful+AI+%2F+ML+systems.;Turning+ideas+into+working+software.;Exploring+computer+vision%2C+RAG+and+intelligent+applications).">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F4B14A&center=true&vCenter=true&width=760&lines=Building+useful+AI+%2F+ML+systems.;Turning+ideas+into+working+software.;Exploring+computer+vision%2C+RAG+and+intelligent+applications](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=2800\&pause=900\&color=F4B14A\&center=true\&vCenter=true\&width=760\&lines=Building+useful+AI+%2F+ML+systems.;Turning+ideas+into+working+software.;Exploring+computer+vision%2C+RAG+and+intelligent+applications)." alt="Animated introduction"/> \</a>
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F4B14A&center=true&vCenter=true&width=760&lines=Building+useful+AI+%2F+ML+systems.;Turning+ideas+into+working+software.;Exploring+computer+vision%2C+RAG+and+intelligent+applications.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F4B14A&center=true&vCenter=true&width=760&lines=Building+useful+AI+%2F+ML+systems.;Turning+ideas+into+working+software.;Exploring+computer+vision%2C+RAG+and+intelligent+applications." alt="Animated introduction" />
+</a>
 
-\<p>   \<a href="[https://github.com/KunalGupta28](https://github.com/KunalGupta28)">\<img src="[https://img.shields.io/badge/GitHub-KunalGupta28-28201C?style=for-the-badge&logo=github&logoColor=F5EBD7](https://img.shields.io/badge/GitHub-KunalGupta28-28201C?style=for-the-badge\&logo=github\&logoColor=F5EBD7)"/>\</a>   \<a href="[https://www.linkedin.com/in/kunal-gupta-28k](https://www.linkedin.com/in/kunal-gupta-28k)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>   \<a href="mailto\:kunalgupta28k\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Say%20Hello-EE5B2D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say%20Hello-EE5B2D?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a> \</p>
+<p>
+  <a href="https://github.com/KunalGupta28"><img src="https://img.shields.io/badge/GitHub-KunalGupta28-28201C?style=for-the-badge&logo=github&logoColor=F5EBD7" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/kunal-gupta-28k"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kunalgupta28k@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EE5B2D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-\</div>
+</div>
 
 ---
 
