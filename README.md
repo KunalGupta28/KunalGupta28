@@ -14,8 +14,8 @@
 
 <p>
   <a href="https://github.com/KunalGupta28"><img src="https://img.shields.io/badge/GitHub-KunalGupta28-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:neelamguptaneelamgupta8@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/kunal-gupta-28k"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kunalgupta28k@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
