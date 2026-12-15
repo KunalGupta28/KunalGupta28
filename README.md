@@ -110,14 +110,14 @@ These projects are selected to show different engineering strengths. Open each r
 <div align="center">
 
 <a href="https://github.com/KunalGupta28">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KunalGupta28&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=67E8F9&text_color=C9D1D9&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KunalGupta28&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=67E8F9&text_color=FFFFFF&number_color=FFFFFF&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
 </a>
 <a href="https://github.com/KunalGupta28">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KunalGupta28&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KunalGupta28&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&langs_count=8" alt="Most used languages" />
 </a>
 
 <a href="https://github.com/KunalGupta28">
-  <img width="90%" src="https://streak-stats.demolab.com?user=KunalGupta28&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+  <img width="90%" src="https://streak-stats.demolab.com?user=KunalGupta28&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=FFFFFF&dates=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 </a>
 
 </div>
