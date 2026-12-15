@@ -88,22 +88,29 @@ These projects are selected to show different engineering strengths. Open each r
   <tr>
     <td valign="top" width="50%">
       <strong>Languages & data</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,sql,r" alt="Python, C++, C, Java, JavaScript, SQL and R" />
+      <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js" alt="Python, C++, C, Java, JavaScript"/>
+      <br/>
+      <img src="https://img.shields.io/badge/SQL-FFFFFF?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+      <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
       <br/><br/>
       <strong>Machine learning</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV and scikit-learn" />
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="PyTorch, TensorFlow, OpenCV and scikit-learn"/>
     </td>
     <td valign="top" width="50%">
       <strong>Data & visualisation</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=pandas,numpy,matlab" alt="Data and scientific computing tools" />
+      <img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB"/>
+      <br/>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
       <br/><br/>
       <strong>Developer tools & platforms</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,linux,docker,mongodb,mysql,sqlite,vscode" alt="Git, GitHub, Linux, Docker and databases" />
+      <img src="https://skillicons.dev/icons?i=git,github,linux,docker,mongodb,mysql,sqlite,vscode" alt="Git, GitHub, Linux, Docker, MongoDB, MySQL, SQLite and VS Code"/>
     </td>
   </tr>
 </table>
 
-**Also worked with:** Oracle Database, PL/SQL, Power BI, Matplotlib, Seaborn, MNE-Python, LangChain, LangGraph, Albumentations, Ultralytics and Jupyter/Colab.
+**Also worked with:** Oracle Database, PL/SQL, Power BI, Seaborn, MNE-Python, LangChain, LangGraph, Albumentations, Ultralytics and Jupyter/Colab.
 
 ## `04` — GitHub telemetry
 
